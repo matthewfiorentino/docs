@@ -724,14 +724,14 @@
       ifText: 'If data will go to a site outside the MUHC or come from one, all parties must sign a data sharing or transfer agreement first.',
       who: 'rf', link: '/kb/conduct/data-documentation/data-security#put-an-agreement-in-place-before-data-leave-or-arrive',
       early: 'Every agreement must be fully executed before MUHC Authorization.' },
-    /* b494 (the b493 fact check's A8): SOP-CR-106's Addendum, section 1.1, binds any transfer of information to or from a
-       non-MUHC site, not only information leaving Quebec, so a study with other sites sees the same line. Levels I to III
-       only: the SOP-CR series binds them, and whether the SOP-LR series sets the same rule for Levels IV and V is asked of QA
-       (those levels keep c-dta, on information leaving Quebec, as before). It never shows with c-dta: "!leave" leaves that
-       answer to c-dta, and "sureOnly" leaves a Not sure answer to c-dta's "If" line.
-       b498 (the b495 pooled look's rows 16 and 17): no answer shows whether data go to or come from a non-MUHC site (a
-       Not sure on the sites, or a study whose only site is the MUHC but whose data come from elsewhere in Quebec, reached
-       no line), so the step shows to every study at Levels I to III. Its sentence carries its own condition. */
+    /* c-dta-sites: SOP-CR-106's Addendum, section 1.1, requires the agreement for any transfer of information to or from a
+       non-MUHC site, not only information leaving Quebec (b494, the b493 fact check's A8). The step has no "on" and no
+       "sureOnly", so it shows to every reader of its types of study ("paths"): Levels I to III, where the SOP-CR series
+       binds, and ANY, a reader who answered "Not sure" to the first question or whose study only interviews or surveys
+       people about past events (pathOf maps both answers to ANY; b511 run-a, A, row 13). No answer shows whether data go
+       to or come from a non-MUHC site, so its sentence carries its own condition (b498, the b495 pooled look's rows 16
+       and 17). Whether the SOP-LR series sets the same rule for Levels IV and V is asked of QA. Those levels keep c-dta,
+       on information leaving Quebec. The two steps never show together: they share no type of study. */
     { id: 'c-dta-sites', stage: 'submit', paths: 'L1 L2D L2S L3 ANY', /* b511 run-a (A, row 13): a reader whose type is not settled may be at Levels I to III, where SOP-CR-106 Addendum 1.1 requires the agreement */
       text: 'Before data go to a site outside the MUHC or come from one, all parties must sign a data sharing or transfer agreement.',
       who: 'rf', link: '/kb/conduct/data-documentation/data-security#put-an-agreement-in-place-before-data-leave-or-arrive',
