@@ -10,7 +10,7 @@ flowchart TB
     subgraph R2 ["`**The participant's decision**`"]
         direction LR
         D{"Does the<br/>participant agree?"} -->|"Yes"| E["Have everyone<br/>required sign and<br/>date the form"]
-        E --> F(["Give the participant<br/>a copy"])
+        E --> F(["`**The participant has consented**<br/>Give the participant<br/>a copy of the form.`"])
         D -->|"No"| X(["`**The participant declines**<br/>Document their decision<br/>and the reason, if known,<br/>on the Screening Log.`"])
     end
     R1 --> R2
