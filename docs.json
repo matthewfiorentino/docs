@@ -76,6 +76,7 @@
                 "pages": [
                   "index",
                   "is-it-research",
+                  "is-it-research-v3",
                   "my-roadmap",
                   "my-roadmap-new",
                   "kb/community/updates"
@@ -91,7 +92,8 @@
                   "paths/level-ii",
                   "paths/level-iii",
                   "paths/level-iv",
-                  "paths/retrospective"
+                  "paths/retrospective",
+                  "paths/retrospective-v3"
                 ]
               },
               {
@@ -100,6 +102,7 @@
                 "pages": [
                   "roles/investigator",
                   "roles/coordinator",
+                  "roles/coordinator-v3",
                   "roles/nurse",
                   "roles/trainee",
                   "roles/volunteer-observer"
@@ -242,6 +245,7 @@
                         "pages": [
                           "kb/conduct/safety-reporting/reportable-events",
                           "kb/conduct/safety-reporting/deviation-management",
+                          "kb/conduct/safety-reporting/deviation-management-v3",
                           "kb/conduct/safety-reporting/study-amendments"
                         ]
                       },
