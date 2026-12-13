@@ -147,9 +147,13 @@
                     "expanded": false,
                     "pages": [
                       "kb/planning/feasibility",
+                      "kb/planning/feasibility-v3",
                       "kb/planning/sponsored-trials",
+                      "kb/planning/sponsored-trials-v3",
                       "kb/planning/sponsor-investigator",
-                      "kb/planning/iit-startup"
+                      "kb/planning/sponsor-investigator-v3",
+                      "kb/planning/iit-startup",
+                      "kb/planning/iit-startup-v3"
                     ]
                   },
                   {
@@ -157,12 +161,19 @@
                     "expanded": false,
                     "pages": [
                       "kb/design/patient-engagement",
+                      "kb/design/patient-engagement-v3",
                       "kb/design/dct-design",
+                      "kb/design/dct-design-v3",
                       "kb/design/software-medical-devices",
+                      "kb/design/software-medical-devices-v3",
                       "kb/design/real-world-evidence",
+                      "kb/design/real-world-evidence-v3",
                       "kb/design/biobanks-registries",
+                      "kb/design/biobanks-registries-v3",
                       "kb/design/multi-centric",
-                      "kb/design/cross-border-studies"
+                      "kb/design/multi-centric-v3",
+                      "kb/design/cross-border-studies",
+                      "kb/design/cross-border-studies-v3"
                     ]
                   },
                   {
