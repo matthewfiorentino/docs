@@ -227,10 +227,15 @@
                     "expanded": false,
                     "pages": [
                       "kb/recruitment/recruitment-enrollment",
+                      "kb/recruitment/recruitment-enrollment-v3",
                       "kb/recruitment/consent",
+                      "kb/recruitment/consent-v3",
                       "kb/recruitment/consent-templates",
+                      "kb/recruitment/consent-templates-v3",
                       "kb/recruitment/pediatric-research",
+                      "kb/recruitment/pediatric-research-v3",
                       "kb/recruitment/vulnerable-populations",
+                      "kb/recruitment/vulnerable-populations-v3",
                       "kb/recruitment/indigenous-research-ethics"
                     ]
                   },
