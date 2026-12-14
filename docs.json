@@ -132,9 +132,13 @@
                 "icon": "rocket",
                 "pages": [
                   "kb/foundations/clinical-research-101",
+                  "kb/foundations/clinical-research-101-v3",
                   "kb/foundations/trial-design",
+                  "kb/foundations/trial-design-v3",
                   "kb/foundations/gcp-quality-by-design",
+                  "kb/foundations/gcp-quality-by-design-v3",
                   "kb/foundations/study-lifecycle",
+                  "kb/foundations/study-lifecycle-v3",
                   "kb/foundations/glossary"
                 ]
               },
