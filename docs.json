@@ -263,9 +263,11 @@
                         "expanded": false,
                         "pages": [
                           "kb/conduct/safety-reporting/reportable-events",
+                          "kb/conduct/safety-reporting/reportable-events-v3",
                           "kb/conduct/safety-reporting/deviation-management",
                           "kb/conduct/safety-reporting/deviation-management-v3",
-                          "kb/conduct/safety-reporting/study-amendments"
+                          "kb/conduct/safety-reporting/study-amendments",
+                          "kb/conduct/safety-reporting/study-amendments-v3"
                         ]
                       },
                       {
@@ -273,8 +275,11 @@
                         "expanded": false,
                         "pages": [
                           "kb/governance/quality-assurance",
+                          "kb/governance/quality-assurance-v3",
                           "kb/conduct/safety-reporting/monitoring-audits",
-                          "kb/conduct/safety-reporting/hc-inspection-guide"
+                          "kb/conduct/safety-reporting/monitoring-audits-v3",
+                          "kb/conduct/safety-reporting/hc-inspection-guide",
+                          "kb/conduct/safety-reporting/hc-inspection-guide-v3"
                         ]
                       }
                     ]
