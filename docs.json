@@ -294,14 +294,19 @@
                 "icon": "scale-balanced",
                 "pages": [
                   "kb/governance/laws-regulations",
+                  "kb/governance/laws-regulations-v3",
                   "kb/governance/institutional-structure",
+                  "kb/governance/institutional-structure-v3",
                   "kb/governance/french-language-requirements",
+                  "kb/governance/french-language-requirements-v3",
                   {
                     "group": "Research Ethics",
                     "expanded": false,
                     "pages": [
                       "kb/governance/research-integrity",
-                      "kb/governance/conflict-of-interest"
+                      "kb/governance/research-integrity-v3",
+                      "kb/governance/conflict-of-interest",
+                      "kb/governance/conflict-of-interest-v3"
                     ]
                   }
                 ]
