@@ -204,9 +204,13 @@
                     "expanded": false,
                     "pages": [
                       "kb/submission/submission-overview",
+                      "kb/submission/submission-overview-v3",
                       "kb/submission/preparing",
+                      "kb/submission/preparing-v3",
                       "kb/submission/tracking-responding",
-                      "kb/governance/privacy"
+                      "kb/submission/tracking-responding-v3",
+                      "kb/governance/privacy",
+                      "kb/governance/privacy-v3"
                     ]
                   },
                   {
