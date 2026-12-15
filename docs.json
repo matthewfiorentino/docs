@@ -195,7 +195,9 @@
                     "expanded": false,
                     "pages": [
                       "kb/team/building-your-team",
-                      "kb/team/edi"
+                      "kb/team/building-your-team-v3",
+                      "kb/team/edi",
+                      "kb/team/edi-v3"
                     ]
                   },
                   {
@@ -452,6 +454,7 @@
                 "icon": "shield-check",
                 "pages": [
                   "training/compliance-requirements",
+                  "training/compliance-requirements-v3",
                   "training/external-certifications"
                 ]
               },
