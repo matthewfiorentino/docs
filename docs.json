@@ -75,11 +75,13 @@
                 "icon": "house",
                 "pages": [
                   "index",
+                  "index-v3",
                   "is-it-research",
                   "is-it-research-v3",
                   "my-roadmap",
                   "my-roadmap-new",
-                  "kb/community/updates"
+                  "kb/community/updates",
+                  "kb/community/updates-v3"
                 ]
               },
               {
@@ -122,7 +124,9 @@
                 "group": "Help",
                 "icon": "circle-question",
                 "pages": [
-                  "faq"
+                  "faq",
+                  "faq-v3",
+                  "contacts-v3"
                 ]
               }
             ]
@@ -134,7 +138,8 @@
                 "group": "Community",
                 "icon": "comments",
                 "pages": [
-                  "kb/community/community-connect"
+                  "kb/community/community-connect",
+                  "kb/community/community-connect-v3"
                 ]
               },
               {
