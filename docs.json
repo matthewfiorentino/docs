@@ -517,14 +517,19 @@
                     "group": "Nagano",
                     "pages": [
                       "apps/nagano/overview",
+                      "apps/nagano/overview-v3",
                       {
                         "group": "User Guide",
                         "expanded": false,
                         "pages": [
                           "apps/nagano/guide-00",
+                          "apps/nagano/guide-00-v3",
                           "apps/nagano/guide-01",
+                          "apps/nagano/guide-01-v3",
                           "apps/nagano/guide-02",
+                          "apps/nagano/guide-02-v3",
                           "apps/nagano/guide-03",
+                          "apps/nagano/guide-03-v3",
                           "apps/nagano/guide-04",
                           "apps/nagano/guide-05",
                           "apps/nagano/guide-06",
