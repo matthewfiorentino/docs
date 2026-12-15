@@ -248,9 +248,13 @@
                         "expanded": false,
                         "pages": [
                           "kb/conduct/data-documentation/data-integrity",
+                          "kb/conduct/data-documentation/data-integrity-v3",
                           "kb/conduct/data-documentation/data-security",
+                          "kb/conduct/data-documentation/data-security-v3",
                           "kb/conduct/data-documentation/edc-query-management",
-                          "kb/planning/ai-in-clinical-research"
+                          "kb/conduct/data-documentation/edc-query-management-v3",
+                          "kb/planning/ai-in-clinical-research",
+                          "kb/planning/ai-in-clinical-research-v3"
                         ]
                       },
                       {

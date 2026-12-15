@@ -1,0 +1,124 @@
+---
+title: "EDC Systems and Query Management"
+sidebarTitle: "EDC Systems and Query Management (v3)"
+description: "Working in a sponsor's electronic data capture (EDC) system: getting access, entering data, answering queries, correcting data and reconciling serious adverse events."
+keywords: ["EDC", "electronic data capture", "data query", "query resolution", "Medidata Rave", "data clarification form", "audit trail", "SAE reconciliation", "CR-014"]
+---
+
+<div className="hub-scope"><span className="hub-scope-label">Applies to</span><span className="hub-scope-tag">Drug studies (Level I)</span><span className="hub-scope-tag">Medical device and surgery studies (Level II)</span><span className="hub-scope-tag">Natural health product studies (Level III)</span><span className="hub-scope-tag">Prospective studies not regulated by Health Canada (Level IV)</span><span className="hub-scope-tag">Retrospective and biobank studies (Level V)</span></div>
+
+In a sponsored study, the sponsor usually provides an electronic data capture (EDC) system — such as Medidata Rave, Oracle InForm or Clinical One, Veeva Vault CDMS or Medrio — to collect study data. Much of a clinical research coordinator's daily work happens there: entering data, answering queries and keeping every change traceable. For studies led at the RI-MUHC that use REDCap, [Capture and Optimization of Research Data (CORD)](/kb/design-support/cord) provides support.
+
+{/* Sources: SOP-CR-014_08, section 5.5 (5.5.2: CRFs, paper or electronic, are created by the Sponsor or Sponsor-Investigator and completed by the CRC, who transcribes de-identified data from source documents) and section 5.8 (5.8.1: the RI-MUHC supports REDCap for investigator-initiated eCRFs). */}
+
+## Get access to the EDC
+
+[Give EDC access only to team members](/sops/cr-014#5-8-3) whose training on the system is documented and who have been delegated the task on the Task Delegation Log. Each team member needs their own account. Make sure that measures of protection, detection and correction are in place, including a secure electronic signature with an audit trail. [Keep the case report form (CRF) completion guidelines](/sops/cr-014#5-8-2), if any, and the training records with the essential documents.
+
+Never share your login, because the system records every action under your name. When someone leaves the study or no longer needs access, you [should tell the sponsor](/kb/conduct/data-documentation/data-security#keep-accounts-and-systems-secure), so that it can change or end their access.
+
+Participants appear in the EDC by their study number, unless the protocol requires otherwise and the Research Ethics Board (REB) has approved it. Enter no name or medical record number. Privacy rules determine [what stays at the site](/kb/governance/privacy#keep-participant-information-confidential).
+
+For a database that the site manages, [create and maintain a list of the users who have access to it](/sops/cr-105#5-2-3), unless the study contract or the data management plan specifies otherwise. If access to the database is restricted, keep track of each user's access privileges.
+
+{/* Sources: SOP-CR-014_08, sections 5.1, 5.5, 5.7 (5.7.4: study identification code only, unless required or permitted and approved by the REB) and 5.8 (5.8.2: documented training; "Retain CRF guidelines (if applicable) and training records with essential study documents"; 5.8.3: "Permit EDC access only to authorized persons with authenticated identification and delegation of this task on the Task Delegation Log"; its second sentence, added in b464, second reader, from the b463 fact check, P27: "Ensure that measures of protection, detection, and correction are in place (secure electronic signature with audit trail)."), /sops/cr-014#5-8-2 and #5-8-3; whose duty: the item names no actor, and section 3.0 makes the QI/PI responsible "for ensuring that clinical data management activities at the site meet all of the applicable" requirements, with every part delegable to trained team members under ICH-GCP ("but remain the ultimate responsibility of the Sponsor-Investigator or QI/PI"), so the sentence is an instruction to the site team, as 5.8.3's first sentence is on this page; section 5.8.1's validation is the sponsor's and the sponsor-investigator's ("Sponsors and Sponsor-Investigators must validate any electronic data capture (EDC) system"), on kb/design-support/cord. "including" reads the SOP's parenthesis as what the measures comprise, not as their whole list (for QA, b464 report). New on the page, for MF; SOP-CR-105_04, sections 2 (scope: "all studies databases managed at the site … unless otherwise stated in the study contract or Data Management Plan") and 5.2 (5.2.3: "Create and maintain a list of users who have access to the database. If there is restricted access to the database, keep track of the access privileges of all users."), /sops/cr-105#5-2-3; SOP-CR-009_08, section 5.7 (5.7.4: approved study identifiers, no nominative information unless required by the protocol and approved by the REB); the International Council for Harmonisation's guideline ICH E6(R3), sections 2.12.10 ("the investigator/institution should … For systems deployed by the sponsor, notify the sponsor when access permissions need to be changed or revoked from an individual"), 4.2.2 and 4.3.8 (attributability to an individual), https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/international-council-harmonisation/guidelines.html. b356 (Nov. 19, 2026; the b258 audit's trim): the sentence on telling the sponsor now links its home, kb/conduct/data-documentation/data-security, "Keep accounts and systems secure" ("You should also tell the sponsor when someone's access to its systems needs to be changed or ended."); "and someone else using your account breaks the trail" cut as a repetition of the sentence's reason. The access, account and login sentences stay: they are obligations, which may repeat (STYLE-HUB B3), and the login sentence carries a reason its home lacks (the home: "Each person on the team has their own account for every system the study uses, and passwords are never shared."; "Give access to an electronic data capture system only to people delegated that task on the Task Delegation Log, after their training on it is documented."). */}
+
+## Enter data promptly
+
+[Enter data as soon as possible](/sops/cr-014#5-7-3) after they are recorded in the source documents, within the timelines specified in the sponsor's data management plan or CRF completion guidelines.
+
+[Only the data that the REB-approved protocol defines should go into the CRF](/sops/cr-014#5-5-1). Enter laboratory results and vital signs as they become available. Enter serious adverse event (SAE) data promptly after [the SAE report itself](/kb/conduct/safety-reporting/reportable-events#key-reporting-timelines), in line with the sponsor's procedures.
+
+Checking the source data before transcribing them is best practice. Once the data are in the CRF, the site [should check them against the source again](/kb/conduct/data-documentation/data-integrity#prepare-for-source-data-verification).
+
+Many queries come from the system's automatic checks:
+- **Range checks** flag values outside the expected range, such as a heart rate of 350. Check the source, and if the value is right, add a comment explaining it.
+- **Consistency checks** flag fields that contradict each other, such as "no concomitant medications" with a medication entered. Review related fields together.
+- **Missing-data checks** flag blank required fields. If a value is unavailable, use the system's "not done" or "not applicable" option rather than leaving the field blank.
+- **Date checks** flag dates that do not fit, such as an end before a start, an event before consent or a procedure outside its visit window.
+
+{/* Sources: SOP-CR-014_08, sections 5.5 (5.5.1: "Only data defined in the REB-approved protocol should be entered into the CRF"), 5.6, 5.7 (5.7.3: "Transcribe data into the CRF as soon as possible after it is collected and recorded in the source documentation"; 5.7.7: "respect the Sponsor's timelines") and 5.9 (5.9.1: "Best practice is to conduct QC of source data prior to transcription into a CRF/eCRF. Again, once data has been transcribed in a CRF/eCRF, the site should conduct QC in order to capture/clarify missed protocol deviations, transcription errors, omissions or any ambiguity"), /sops/cr-014#5-5-1, #5-7-3 and #5-9-1; SOP-CR-103_04, section 5.2 (5.2.4: the data management plan's "data entry guidelines … the data query process and associated timelines"); ICH E6(R3), section 4.2.1. b356 (Nov. 19, 2026; the b258 audit's trim, REPEATS #293 and #294): the two sentences on checking source data, word for word on kb/conduct/data-documentation/data-integrity, "Prepare for source data verification", are now one sentence that links there; the list of what the check looks for stays on that home. */}
+
+## Answer queries
+
+A query is a request from the sponsor's data managers or monitor to clarify or correct an entry. To answer a query:
+1. Read the query and answer the question it asks.
+2. If the entry was right, say so and cite the source. If it was wrong, correct it and explain the correction.
+3. Send medical questions to the physician investigator or to the sub-investigator delegated medical assessments. Medical questions include whether an adverse event is related to the product and whether a result is clinically significant.
+
+The data manager or monitor closes the query or asks again. A vague answer, such as "will check", brings another query.
+
+| Instead of | Write |
+|---|---|
+| "Confirmed" | "Value confirmed against the source document dated 15-Mar-2026. The investigator's screening note documents baseline bradycardia." |
+| "Updated" | "Corrected from 15-Mar-2026 to 15-Apr-2026: transcription error. The source document shows the visit on 15-Apr-2026." |
+| "Will check" | Check first, then answer with the source. |
+| "N/A" | "Assessment not done: the participant declined the optional MRI, which protocol section 6.3 allows." |
+
+### Paper queries and response timelines
+
+A query on paper comes on the sponsor's data clarification form. [Review it, sign it and return the original to the sponsor](/sops/cr-014#5-9-7), unless you agreed otherwise. Keep a copy in the investigator site file (ISF). A request sent by email should be printed and filed with the source data.
+
+The sponsor's data management plan, monitoring plan or CRF guidelines may set the timeline for answering queries. For a study sponsored by an RI-MUHC investigator, the RI-MUHC's standard operating procedures (SOPs) include a [monitoring plan template](/sops/cr-013#appendix-3) under which the site should resolve remaining queries within 2 weeks of the monitoring visit.
+
+Monitors may post queries at their visits for the site to resolve. The number of data management queries is among the factors that may lead the sponsor to monitor more often.
+
+{/* Sources: SOP-CR-014_08, section 5.9 (5.9.7: "Receive requests for data modification … on a Data Clarification Form (DCF) or equivalent (e.g., email which should be printed and filed with source data … Review and sign the DCF (or equivalent). Return the original document to the Sponsor or Sponsor-Investigator (or as otherwise agreed upon). Retain a copy with the essential study documents in the ISF"), /sops/cr-014#5-9-7; SOP-CR-012_08, section 5.1 (5.1.3: "MD QI/PI/Su-Is are delegated AE/SAE Assessment and SUSAR review"); SOP-CR-013_08, section 5.1 (5.1.3: the number of data management queries among the factors for monitoring frequency; 5.10.3: queries after source data verification) and Appendix 3 (the sponsor-investigator monitoring plan template, 10.3.8: "All remaining data queries should be resolved by the site within 2 weeks of the monitoring visit"), /sops/cr-013#appendix-3; SOP-CR-103_04, section 5.2 (the data query process and timelines in the data management plan); ICH E6(R3), sections 3.11.4 and 4.2.1. */}
+
+## Correct data and keep the audit trail
+
+For each change, the EDC's audit trail records who made it, when, the old and new values and the reason where needed. The audit trail is the electronic version of [the single line drawn through a paper entry](/kb/conduct/data-documentation/data-integrity#record-and-correct-data-properly). Corrections in the EDC follow these rules:
+- Give a reason for every correction unless it is obvious, and use the field to explain what was wrong.
+- Nothing is erased. A changed or deleted value stays in the audit trail. The audit trail itself should be changed only in rare cases, such as a participant's personal information entered by mistake, and then with a record of what was done and why.
+- Health Canada inspectors and sponsors' auditors can review audit trails, including corrections made long after the event or without an adequate reason.
+
+### Databases managed by the site
+
+For databases that the site manages, the RI-MUHC's SOPs apply unless the study contract or the data management plan specifies otherwise.
+
+When data are entered directly into the electronic case report form (eCRF) with no paper record, [the RI-MUHC's SOPs require a computer-generated, time-stamped audit trail](/sops/cr-105#5-3-2). For each change, addition or deletion, the audit trail must show:
+- Its date and time.
+- The user who made it.
+- The reason.
+- The old and new values.
+
+The RI-MUHC's SOPs also require that:
+- Where an electronic audit trail is not possible, [a paper trail of all modifications, deletions and additions is kept](/sops/cr-105#5-3-1), with the date and time, the reason for each change and the initials of the person who made it.
+- [Changes requested after the database is locked](/sops/cr-105#5-3-3) that the audit trail cannot capture are documented clearly.
+- [A data loss protection process for the database is created, maintained and documented](/sops/cr-105#5-4-3), and backup and recovery of the database are tested periodically.
+
+{/* Sources: SOP-CR-014_08, sections 5.6 (5.6.2: "Draw a single line through the data to be corrected … (this is your audit trail)") and 5.9 (5.9.6: who, when and why modifications were made); SOP-CR-105_04, sections 2 (scope: "all studies databases managed at the site … unless otherwise stated in the study contract or Data Management Plan"), 5.3 (5.3.1: "Where an electronic audit trail is not possible, a paper trail documenting all modifications, deletions and additions must be maintained, including the date and time, the reason for change and initials of the person making the change"; 5.3.2: for data entered directly into an eCRF, audit trails "must be computer-generated and time-stamped and must contain: The date and time of the change, addition or deletion. The user making the change, addition or deletion. The reason for the change, addition or deletion. The old value. The new value"; 5.3.3: "Data modifications, deletions and additions requested after database lock and which are outside of the audit trail capability must be clearly documented") and 5.4 (5.4.3: "Create, maintain and document a data loss protection (DLP) process for the database. Database backup and recovery must be periodically tested."), /sops/cr-105#5-3-1, #5-3-2, #5-3-3 and #5-4-3; ICH E6(R3), section 4.2.2 (changes and deletions documented, with the reason where appropriate; audit trails "should not be modified except in rare circumstances (e.g., when a participant's personal information is inadvertently included in the data) and only if a log of such action and justification is maintained") and glossary ("Audit Trail"). */}
+
+## Reconcile SAE data
+
+<div className="hub-scope"><span className="hub-scope-label">Applies to</span><span className="hub-scope-tag">Drug studies (Level I)</span><span className="hub-scope-tag">Medical device and surgery studies (Level II)</span><span className="hub-scope-tag">Natural health product studies (Level III)</span><span className="hub-scope-tag">Prospective studies not regulated by Health Canada (Level IV)</span></div>
+
+SAE data usually go in two places: the sponsor's safety database (through the SAE report form) and the EDC (on the adverse event pages). The sponsor's data managers reconcile the two databases by comparing them and send reconciliation queries about any difference, such as:
+- An SAE in the safety database that is not yet in the EDC.
+- Dates or outcomes recorded differently.
+- A causality assessment in the EDC that differs from the SAE form.
+
+A change to a causality assessment is a medical judgment for the physician investigator or a delegated sub-investigator.
+
+If the sponsor collects SAE reports in its EDC, print the eCRF report with proof of the sponsor's receipt and its date. File the printout in the ISF and record it on the SAE Reporting Log. The RI-MUHC's SOPs [recommend completing the RI-MUHC SAE report template](/sops/cr-012#5-4-3) before transcribing the SAE into the sponsor's eCRF report, and keeping the template in the ISF.
+
+Answer reconciliation queries promptly. For a database your team manages, [the RI-MUHC's SOPs require all SAEs to be reconciled](/sops/cr-107#5-2-1) before the database is locked, unless the study contract or the data management plan specifies otherwise. A sponsor's database follows the sponsor's own procedures.
+
+{/* Sources: SOP-CR-107_04, sections 2 (scope: "unless otherwise stated in the study contract or Data Management Plan") and 5.2 (5.2.1: "Ensure that all SAEs are reconciled appropriately" among the lock activities), /sops/cr-107#5-2-1; SOP-CR-012_08, sections 5.1 (5.1.3: medical assessments delegated to physicians) and 5.4 (5.4.3: "it is recommended to use the RI-MUHC SAE report template to keep in the ISF prior to transcribing into the Sponsor's eCRF SAE report"; "Ensure that the eCRF report and proof of SAE reporting with date of Sponsor's receipt is printed and filed in the ISF and documented on the SAE Reporting Log"), /sops/cr-012#5-4-3; SOP-CR-103_04, section 5.2 (SAE data reconciliation in the data management plan); ICH E6(R3), section 4.2.6 (reconciliation of relevant databases). */}
+
+## Contacts
+
+| Write to | About |
+|---|---|
+| The sponsor's data manager or monitor for your study | The EDC itself, its queries and its timelines. |
+| CORD, [cord@rimuhc.ca](mailto:cord@rimuhc.ca) | REDCap for studies led at the RI-MUHC. |
+| <Tooltip tip="The RI-MUHC's Quality Assurance department, which checks the credentials and training of each investigator who submits a study, audits research and maintains the RI-MUHC's SOPs." headline="Quality Assurance (QA)" cta="Full definition" href="/kb/foundations/glossary#qa">Quality Assurance</Tooltip>, [QAClinicalResearch@muhc.mcgill.ca](mailto:QAClinicalResearch@muhc.mcgill.ca) | Documentation practice. |
+| The Research Facilitator, [research.facilitator@muhc.mcgill.ca](mailto:research.facilitator@muhc.mcgill.ca) | RI-MUHC processes and SOPs. |
+
+{/* Checked against: SOP-CR-009_08 and SOP-CR-014_08 (May 1, 2025); SOP-CR-012_08 and SOP-CR-013_08 (June 19, 2023); SOP-CR-103_04, SOP-CR-105_04 and SOP-CR-107_04 (RI-MUHC effective Sept. 1, 2018; N2 versions of May 15, 2017); ICH E6(R3) Step 4 (Jan. 6, 2025). Site pass B13 (Nov. 14, 2026): sources moved from the "Based on" lines into links and hidden comments. Kept out of the reader's view (MF, Nov. 9); a script finds these lines when a new SOP set arrives. */}
+
+Last reviewed: November 2026.
+
+import HubDisclaimer from '/snippets/hub-disclaimer.mdx';
+
+<HubDisclaimer />
