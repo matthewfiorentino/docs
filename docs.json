@@ -479,7 +479,9 @@
                 "icon": "flask",
                 "pages": [
                   "cim/services",
-                  "cim/planning"
+                  "cim/services-v3",
+                  "cim/planning",
+                  "cim/planning-v3"
                 ]
               }
             ]
@@ -494,6 +496,7 @@
                   "kb/design-support/bcu",
                   "kb/design-support/cord",
                   "kb/design-support/act-ctu",
+                  "kb/design-support/act-ctu-v3",
                   "kb/design-support/patient-data"
                 ]
               }
