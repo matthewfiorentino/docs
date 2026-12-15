@@ -107,11 +107,15 @@
                 "icon": "users",
                 "pages": [
                   "roles/investigator",
+                  "roles/investigator-v3",
                   "roles/coordinator",
                   "roles/coordinator-v3",
                   "roles/nurse",
+                  "roles/nurse-v3",
                   "roles/trainee",
-                  "roles/volunteer-observer"
+                  "roles/trainee-v3",
+                  "roles/volunteer-observer",
+                  "roles/volunteer-observer-v3"
                 ]
               },
               {
