@@ -455,7 +455,8 @@
                 "pages": [
                   "training/compliance-requirements",
                   "training/compliance-requirements-v3",
-                  "training/external-certifications"
+                  "training/external-certifications",
+                  "training/external-certifications-v3"
                 ]
               },
               {
@@ -463,7 +464,9 @@
                 "icon": "lightbulb",
                 "pages": [
                   "training/cantrain",
-                  "training/supplementary-training"
+                  "training/cantrain-v3",
+                  "training/supplementary-training",
+                  "training/supplementary-training-v3"
                 ]
               }
             ]
