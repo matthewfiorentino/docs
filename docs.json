@@ -218,8 +218,11 @@
                     "expanded": false,
                     "pages": [
                       "kb/site-activation/site-setup",
+                      "kb/site-activation/site-setup-v3",
                       "kb/site-activation/protocol-documents",
-                      "kb/site-activation/isf"
+                      "kb/site-activation/protocol-documents-v3",
+                      "kb/site-activation/isf",
+                      "kb/site-activation/isf-v3"
                     ]
                   },
                   {
@@ -302,7 +305,9 @@
                     "expanded": false,
                     "pages": [
                       "kb/close-out/close-out",
-                      "kb/close-out/publications"
+                      "kb/close-out/close-out-v3",
+                      "kb/close-out/publications",
+                      "kb/close-out/publications-v3"
                     ]
                   }
                 ]
