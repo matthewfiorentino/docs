@@ -87,8 +87,11 @@
                 "icon": "route",
                 "pages": [
                   "paths/index",
+                  "paths/index-v3",
                   "paths/hc-regulated",
+                  "paths/hc-regulated-v3",
                   "paths/level-i",
+                  "paths/level-i-v3",
                   "paths/level-ii",
                   "paths/level-iii",
                   "paths/level-iv",
