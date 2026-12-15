@@ -494,10 +494,13 @@
                 "icon": "handshake",
                 "pages": [
                   "kb/design-support/bcu",
+                  "kb/design-support/bcu-v3",
                   "kb/design-support/cord",
+                  "kb/design-support/cord-v3",
                   "kb/design-support/act-ctu",
                   "kb/design-support/act-ctu-v3",
-                  "kb/design-support/patient-data"
+                  "kb/design-support/patient-data",
+                  "kb/design-support/patient-data-v3"
                 ]
               }
             ]
