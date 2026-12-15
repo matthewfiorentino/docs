@@ -546,7 +546,8 @@
                 "icon": "graduation-cap",
                 "description": "Mandatory training and SOP compliance program",
                 "pages": [
-                  "apps/talentlms"
+                  "apps/talentlms",
+                  "apps/talentlms-v3"
                 ]
               },
               {
@@ -554,7 +555,8 @@
                 "icon": "database",
                 "description": "Secure research data capture and surveys",
                 "pages": [
-                  "apps/redcap"
+                  "apps/redcap",
+                  "apps/redcap-v3"
                 ]
               },
               {
@@ -562,7 +564,8 @@
                 "icon": "notes-medical",
                 "description": "Electronic medical records access for research",
                 "pages": [
-                  "apps/oacis"
+                  "apps/oacis",
+                  "apps/oacis-v3"
                 ]
               },
               {
@@ -570,7 +573,8 @@
                 "icon": "microscope",
                 "description": "CIM technical platform bookings",
                 "pages": [
-                  "apps/crosslab"
+                  "apps/crosslab",
+                  "apps/crosslab-v3"
                 ]
               }
             ]
