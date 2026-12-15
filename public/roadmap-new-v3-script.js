@@ -1908,7 +1908,7 @@
     marks.forEach(function (m) {
       h += esc(text.slice(at, m.start));
       var w = text.slice(m.start, m.end);
-      if (m.kind === 'page') h += '<a href="' + esc(href(m.target)) + '">' + esc(w) + '</a>';
+      if (m.kind === 'page') h += '<a href="' + esc(href(m.target)) + '" target="_blank" rel="noopener noreferrer">' + esc(w) + '</a>';
       else h += mailName(m.target, w);
       at = m.end;
     });
@@ -2024,7 +2024,7 @@
   /* b488: a step is a square mark, its short name in bold, then its sentence with the link on the words that name its
      destination. A step that may apply says whom to ask. */
   function itemHtml(s, extra) {
-    var nameHtml = s.kwName ? '<a href="' + esc(href(s.link)) + '">' + esc(s.name) + '</a>' : esc(s.name);
+    var nameHtml = s.kwName ? '<a href="' + esc(href(s.link)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>' : esc(s.name);
     var h = '<li>' + (s.name ? '<b>' + nameHtml + '.</b> ' : '') + lineHtml(s.text, s.kw, s.link, s.mails, s.kwName);
     if (s.why) h += '<span class="rmn-sub">' + esc(s.why) + '</span>';
     /* b488: a line that already opens with "If you aren’t sure" gets "Ask …" only; a line that names whom to ask, nothing. */
