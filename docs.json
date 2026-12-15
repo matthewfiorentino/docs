@@ -193,10 +193,15 @@
                     "expanded": false,
                     "pages": [
                       "kb/funding/funding-applications",
+                      "kb/funding/funding-applications-v3",
                       "kb/funding/budgets-contracts",
+                      "kb/funding/budgets-contracts-v3",
                       "kb/funding/clinical-trial-agreements",
+                      "kb/funding/clinical-trial-agreements-v3",
                       "kb/funding/research-liability-insurance",
-                      "kb/funding/research-grants"
+                      "kb/funding/research-liability-insurance-v3",
+                      "kb/funding/research-grants",
+                      "kb/funding/research-grants-v3"
                     ]
                   },
                   {
