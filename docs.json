@@ -541,10 +541,15 @@
                           "apps/nagano/guide-08",
                           "apps/nagano/guide-08-v3",
                           "apps/nagano/guide-09",
+                          "apps/nagano/guide-09-v3",
                           "apps/nagano/guide-10",
+                          "apps/nagano/guide-10-v3",
                           "apps/nagano/guide-11",
+                          "apps/nagano/guide-11-v3",
                           "apps/nagano/guide-12",
-                          "apps/nagano/guide-13"
+                          "apps/nagano/guide-12-v3",
+                          "apps/nagano/guide-13",
+                          "apps/nagano/guide-13-v3"
                         ]
                       }
                     ]
